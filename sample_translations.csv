@@ -1,0 +1,9 @@
+ID,Source,Target,Issue,Context,Row
+login.title,Sign in to your account,Đăng nhập vào tài khoản của bạn,EMPTY_TARGET,Login screen heading,2
+login.error,"Wrong password. {0} attempts left.",Sai mật khẩu. Còn {0} lần thử.,EMPTY_TARGET,Login screen error line,3
+cart.total,"Total: {0} for {1} item(s)","Tổng: {0} cho {1} sản phẩm",PLACEHOLDER_MISMATCH,Cart footer,4
+cart.empty,Your cart is empty.,Giỏ hàng của bạn đang trống.,EMPTY_TARGET,Cart empty state,5
+menu.settings,Settings,Cài đặt,SAME_AS_SOURCE,Main menu,6
+footer.legal,Read the <b>terms</b> before you continue,Đọc <b>điều khoản</b> trước khi tiếp tục,PLACEHOLDER_MISMATCH,Footer small print,7
+button.save,Save,Lưu,WHITESPACE_MISMATCH,Toolbar,8
+orphan.string,Not on the sheet,Chuỗi thử,EMPTY_TARGET,deliberately not on the sheet,99
